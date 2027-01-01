@@ -1,5 +1,4 @@
 
-//import { generateAIResponse } from "../services/ollamaService.js";
 import { generateGeminiResponse } from "../services/geminiService.js";
 export const sendMessage = async (req, res) => {
     try {
